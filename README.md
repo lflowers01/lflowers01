@@ -14,7 +14,6 @@ I study AI at Purdue and build tools that let AI agents do real work. Most insta
 | [**Twitter/X MCP**](https://github.com/lflowers01/twitter-mcp) | MCP server | Search, read, draft and post on X from your agent. Runs locally, no API key. | Claude Code, Codex |
 | [**Study Skills**](https://github.com/lflowers01/study-skills) | Agent skills | Builds an exam study site from your course materials and tutors you on your weak spots. | Claude Code, Codex |
 | [**Academic Dashboard**](https://github.com/lflowers01/academic-dashboard) | Windows app | Purdue Brightspace due dates in one calendar and to-do list, with daily notifications. | Set up by Claude Code or Codex |
-| [**Jack & Jill + Career Ops**](https://github.com/lflowers01/jack-and-jill-career-ops) | Agent skill | Resume tailoring through Jack & Jill, wired into Career Ops. Windows only. | Claude Code, Codex |
 
 **In progress:** UGC MCP, which extends the Twitter server to more social platforms. Not released yet.
 
