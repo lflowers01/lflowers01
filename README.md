@@ -24,5 +24,5 @@ I study AI at Purdue and build tools that let AI agents do real work. Most insta
 
 ## More
 
-[Website](https://www.lucasflowers.com) · [Projects](https://www.lucasflowers.com/projects/) · [PaintedDesktop](https://github.com/lflowers01/PaintedDesktop)
+[Website](https://www.lucasflowers.com) · [AI tools](https://www.lucasflowers.com/projects/ai-tools) · [PaintedDesktop](https://github.com/lflowers01/PaintedDesktop)
 
